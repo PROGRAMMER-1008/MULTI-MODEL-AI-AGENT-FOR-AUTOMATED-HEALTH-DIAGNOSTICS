@@ -1,0 +1,617 @@
+{
+  "metadata": {
+    "report_id": "RPT00019",
+    "patient_id": "PAT25118",
+    "test_date": "2026-01-17",
+    "lab_name": "QuickDiagnostics",
+    "gender": "female",
+    "age": 36,
+    "processing_time": 0.0
+  },
+  "parameter_summary": {
+    "total_parameters": 15,
+    "normal": 12,
+    "abnormal": 2,
+    "critical": 0,
+    "borderline": 1,
+    "parameters_by_status": {
+      "normal": [
+        "HEMOGLOBIN",
+        "WBC",
+        "RBC",
+        "PLATELETS",
+        "GLUCOSE",
+        "HDL",
+        "CREATININE",
+        "BUN",
+        "ALT",
+        "AST",
+        "TSH",
+        "HBA1C"
+      ],
+      "high": [
+        "CHOLESTEROL",
+        "LDL"
+      ],
+      "borderline_high": [
+        "TRIGLYCERIDES"
+      ]
+    }
+  },
+  "interpretations": [
+    {
+      "original_name": "Hemoglobin",
+      "standard_name": "HEMOGLOBIN",
+      "value": 13.9,
+      "unit": "g/dL",
+      "reference_min": 12.0,
+      "reference_max": 15.5,
+      "extraction_confidence": 1.0,
+      "is_valid": true,
+      "validation_notes": [],
+      "status": "normal",
+      "deviation_percentage": 0.0,
+      "interpretation_message": "Hemoglobin is within normal range.",
+      "requires_attention": false,
+      "is_critical": false
+    },
+    {
+      "original_name": "WBC",
+      "standard_name": "WBC",
+      "value": 9.53,
+      "unit": "10^3/\u03bcL",
+      "reference_min": 4.0,
+      "reference_max": 11.0,
+      "extraction_confidence": 1.0,
+      "is_valid": true,
+      "validation_notes": [],
+      "status": "normal",
+      "deviation_percentage": 0.0,
+      "interpretation_message": "Wbc is within normal range.",
+      "requires_attention": false,
+      "is_critical": false
+    },
+    {
+      "original_name": "RBC",
+      "standard_name": "RBC",
+      "value": 4.47,
+      "unit": "10^6/\u03bcL",
+      "reference_min": 4.2,
+      "reference_max": 5.4,
+      "extraction_confidence": 1.0,
+      "is_valid": true,
+      "validation_notes": [],
+      "status": "normal",
+      "deviation_percentage": 0.0,
+      "interpretation_message": "Rbc is within normal range.",
+      "requires_attention": false,
+      "is_critical": false
+    },
+    {
+      "original_name": "Platelets",
+      "standard_name": "PLATELETS",
+      "value": 289.49,
+      "unit": "10^3/\u03bcL",
+      "reference_min": 150,
+      "reference_max": 400,
+      "extraction_confidence": 1.0,
+      "is_valid": true,
+      "validation_notes": [],
+      "status": "normal",
+      "deviation_percentage": 0.0,
+      "interpretation_message": "Platelets is within normal range.",
+      "requires_attention": false,
+      "is_critical": false
+    },
+    {
+      "original_name": "Glucose",
+      "standard_name": "GLUCOSE",
+      "value": 82.2,
+      "unit": "mg/dL",
+      "reference_min": 70,
+      "reference_max": 100,
+      "extraction_confidence": 1.0,
+      "is_valid": true,
+      "validation_notes": [],
+      "status": "normal",
+      "deviation_percentage": 0.0,
+      "interpretation_message": "Glucose is within normal range.",
+      "requires_attention": false,
+      "is_critical": false
+    },
+    {
+      "original_name": "Total_Cholesterol",
+      "standard_name": "CHOLESTEROL",
+      "value": 249.3,
+      "unit": "mg/dL",
+      "reference_min": 0,
+      "reference_max": 200,
+      "extraction_confidence": 1.0,
+      "is_valid": true,
+      "validation_notes": [],
+      "status": "high",
+      "deviation_percentage": 24.7,
+      "interpretation_message": "Cholesterol is elevated above normal range.",
+      "requires_attention": true,
+      "is_critical": false
+    },
+    {
+      "original_name": "HDL",
+      "standard_name": "HDL",
+      "value": 488.3,
+      "unit": "mg/dL",
+      "reference_min": 50,
+      "reference_max": 999,
+      "extraction_confidence": 1.0,
+      "is_valid": true,
+      "validation_notes": [],
+      "status": "normal",
+      "deviation_percentage": 0.0,
+      "interpretation_message": "Hdl is within normal range.",
+      "requires_attention": false,
+      "is_critical": false
+    },
+    {
+      "original_name": "LDL",
+      "standard_name": "LDL",
+      "value": 129.6,
+      "unit": "mg/dL",
+      "reference_min": 0,
+      "reference_max": 100,
+      "extraction_confidence": 1.0,
+      "is_valid": true,
+      "validation_notes": [],
+      "status": "high",
+      "deviation_percentage": 29.6,
+      "interpretation_message": "Ldl is elevated above normal range.",
+      "requires_attention": true,
+      "is_critical": false
+    },
+    {
+      "original_name": "Triglycerides",
+      "standard_name": "TRIGLYCERIDES",
+      "value": 161.8,
+      "unit": "mg/dL",
+      "reference_min": 0,
+      "reference_max": 150,
+      "extraction_confidence": 1.0,
+      "is_valid": true,
+      "validation_notes": [],
+      "status": "borderline_high",
+      "deviation_percentage": 7.9,
+      "interpretation_message": "Triglycerides is slightly elevated (borderline high).",
+      "requires_attention": false,
+      "is_critical": false
+    },
+    {
+      "original_name": "Creatinine",
+      "standard_name": "CREATININE",
+      "value": 1.0,
+      "unit": "mg/dL",
+      "reference_min": 0.6,
+      "reference_max": 1.1,
+      "extraction_confidence": 1.0,
+      "is_valid": true,
+      "validation_notes": [],
+      "status": "normal",
+      "deviation_percentage": 0.0,
+      "interpretation_message": "Creatinine is within normal range.",
+      "requires_attention": false,
+      "is_critical": false
+    },
+    {
+      "original_name": "BUN",
+      "standard_name": "BUN",
+      "value": 11.1,
+      "unit": "mg/dL",
+      "reference_min": 7,
+      "reference_max": 20,
+      "extraction_confidence": 1.0,
+      "is_valid": true,
+      "validation_notes": [],
+      "status": "normal",
+      "deviation_percentage": 0.0,
+      "interpretation_message": "Bun is within normal range.",
+      "requires_attention": false,
+      "is_critical": false
+    },
+    {
+      "original_name": "ALT",
+      "standard_name": "ALT",
+      "value": 18.0,
+      "unit": "U/L",
+      "reference_min": 7,
+      "reference_max": 56,
+      "extraction_confidence": 1.0,
+      "is_valid": true,
+      "validation_notes": [],
+      "status": "normal",
+      "deviation_percentage": 0.0,
+      "interpretation_message": "Alt is within normal range.",
+      "requires_attention": false,
+      "is_critical": false
+    },
+    {
+      "original_name": "AST",
+      "standard_name": "AST",
+      "value": 24.0,
+      "unit": "U/L",
+      "reference_min": 10,
+      "reference_max": 40,
+      "extraction_confidence": 1.0,
+      "is_valid": true,
+      "validation_notes": [],
+      "status": "normal",
+      "deviation_percentage": 0.0,
+      "interpretation_message": "Ast is within normal range.",
+      "requires_attention": false,
+      "is_critical": false
+    },
+    {
+      "original_name": "TSH",
+      "standard_name": "TSH",
+      "value": 2.2,
+      "unit": "mIU/L",
+      "reference_min": 0.4,
+      "reference_max": 4.0,
+      "extraction_confidence": 1.0,
+      "is_valid": true,
+      "validation_notes": [],
+      "status": "normal",
+      "deviation_percentage": 0.0,
+      "interpretation_message": "Tsh is within normal range.",
+      "requires_attention": false,
+      "is_critical": false
+    },
+    {
+      "original_name": "HbA1c",
+      "standard_name": "HBA1C",
+      "value": 5.1,
+      "unit": "%",
+      "reference_min": 4.0,
+      "reference_max": 5.6,
+      "extraction_confidence": 1.0,
+      "is_valid": true,
+      "validation_notes": [],
+      "status": "normal",
+      "deviation_percentage": 0.0,
+      "interpretation_message": "Hba1C is within normal range.",
+      "requires_attention": false,
+      "is_critical": false
+    }
+  ],
+  "pattern_analysis": {
+    "patterns": [
+      {
+        "pattern_name": "cardiovascular_risk",
+        "description": "Cardiovascular Risk Indicators",
+        "matching_parameters": [
+          {
+            "parameter": "CHOLESTEROL",
+            "value": 249.3,
+            "condition": "high",
+            "threshold": 200
+          },
+          {
+            "parameter": "LDL",
+            "value": 129.6,
+            "condition": "high",
+            "threshold": 100
+          },
+          {
+            "parameter": "TRIGLYCERIDES",
+            "value": 161.8,
+            "condition": "high",
+            "threshold": 150
+          }
+        ],
+        "confidence": 0.75
+      }
+    ],
+    "risk_scores": {
+      "cardiovascular": {
+        "score": 1.7,
+        "level": "low",
+        "factors_evaluated": [
+          "cholesterol",
+          "LDL",
+          "HDL",
+          "triglycerides"
+        ],
+        "description": "Cardiovascular risk is low based on lipid panel"
+      },
+      "diabetes": {
+        "score": 0.0,
+        "level": "low",
+        "factors_evaluated": [
+          "glucose",
+          "HbA1c"
+        ],
+        "description": "Diabetes risk is low based on glucose markers"
+      }
+    },
+    "ratios": {
+      "cholesterol_hdl_ratio": {
+        "value": 0.51,
+        "interpretation": "optimal",
+        "description": "Total Cholesterol to HDL ratio"
+      },
+      "ldl_hdl_ratio": {
+        "value": 0.27,
+        "interpretation": "optimal",
+        "description": "LDL to HDL ratio"
+      },
+      "bun_creatinine_ratio": {
+        "value": 11.1,
+        "interpretation": "normal",
+        "description": "BUN to Creatinine ratio"
+      }
+    },
+    "overall_risk_level": {
+      "level": "moderate",
+      "description": "Some risk factors identified - monitoring recommended",
+      "patterns_found": 1,
+      "high_risk_scores": 0
+    }
+  },
+  "synthesized_findings": {
+    "categorized_parameters": {
+      "critical": [],
+      "abnormal": [
+        {
+          "name": "CHOLESTEROL",
+          "value": 249.3,
+          "unit": "mg/dL",
+          "reference_range": "0 - 200",
+          "status": "high",
+          "message": "Cholesterol is elevated above normal range."
+        },
+        {
+          "name": "LDL",
+          "value": 129.6,
+          "unit": "mg/dL",
+          "reference_range": "0 - 100",
+          "status": "high",
+          "message": "Ldl is elevated above normal range."
+        }
+      ],
+      "borderline": [
+        {
+          "name": "TRIGLYCERIDES",
+          "value": 161.8,
+          "unit": "mg/dL",
+          "reference_range": "0 - 150",
+          "status": "borderline_high",
+          "message": "Triglycerides is slightly elevated (borderline high)."
+        }
+      ],
+      "normal": [
+        {
+          "name": "HEMOGLOBIN",
+          "value": 13.9,
+          "unit": "g/dL",
+          "reference_range": "12.0 - 15.5",
+          "status": "normal",
+          "message": "Hemoglobin is within normal range."
+        },
+        {
+          "name": "WBC",
+          "value": 9.53,
+          "unit": "10^3/\u03bcL",
+          "reference_range": "4.0 - 11.0",
+          "status": "normal",
+          "message": "Wbc is within normal range."
+        },
+        {
+          "name": "RBC",
+          "value": 4.47,
+          "unit": "10^6/\u03bcL",
+          "reference_range": "4.2 - 5.4",
+          "status": "normal",
+          "message": "Rbc is within normal range."
+        },
+        {
+          "name": "PLATELETS",
+          "value": 289.49,
+          "unit": "10^3/\u03bcL",
+          "reference_range": "150 - 400",
+          "status": "normal",
+          "message": "Platelets is within normal range."
+        },
+        {
+          "name": "GLUCOSE",
+          "value": 82.2,
+          "unit": "mg/dL",
+          "reference_range": "70 - 100",
+          "status": "normal",
+          "message": "Glucose is within normal range."
+        },
+        {
+          "name": "HDL",
+          "value": 488.3,
+          "unit": "mg/dL",
+          "reference_range": "50 - 999",
+          "status": "normal",
+          "message": "Hdl is within normal range."
+        },
+        {
+          "name": "CREATININE",
+          "value": 1.0,
+          "unit": "mg/dL",
+          "reference_range": "0.6 - 1.1",
+          "status": "normal",
+          "message": "Creatinine is within normal range."
+        },
+        {
+          "name": "BUN",
+          "value": 11.1,
+          "unit": "mg/dL",
+          "reference_range": "7 - 20",
+          "status": "normal",
+          "message": "Bun is within normal range."
+        },
+        {
+          "name": "ALT",
+          "value": 18.0,
+          "unit": "U/L",
+          "reference_range": "7 - 56",
+          "status": "normal",
+          "message": "Alt is within normal range."
+        },
+        {
+          "name": "AST",
+          "value": 24.0,
+          "unit": "U/L",
+          "reference_range": "10 - 40",
+          "status": "normal",
+          "message": "Ast is within normal range."
+        },
+        {
+          "name": "TSH",
+          "value": 2.2,
+          "unit": "mIU/L",
+          "reference_range": "0.4 - 4.0",
+          "status": "normal",
+          "message": "Tsh is within normal range."
+        },
+        {
+          "name": "HBA1C",
+          "value": 5.1,
+          "unit": "%",
+          "reference_range": "4.0 - 5.6",
+          "status": "normal",
+          "message": "Hba1C is within normal range."
+        }
+      ]
+    },
+    "key_findings": [
+      {
+        "type": "clinical_pattern",
+        "severity": "high",
+        "title": "Cardiovascular Risk Indicators",
+        "description": "Pattern identified with 75% confidence",
+        "details": {
+          "pattern_name": "cardiovascular_risk",
+          "description": "Cardiovascular Risk Indicators",
+          "matching_parameters": [
+            {
+              "parameter": "CHOLESTEROL",
+              "value": 249.3,
+              "condition": "high",
+              "threshold": 200
+            },
+            {
+              "parameter": "LDL",
+              "value": 129.6,
+              "condition": "high",
+              "threshold": 100
+            },
+            {
+              "parameter": "TRIGLYCERIDES",
+              "value": 161.8,
+              "condition": "high",
+              "threshold": 150
+            }
+          ],
+          "confidence": 0.75
+        }
+      }
+    ],
+    "priority_issues": [
+      {
+        "priority": 2,
+        "category": "High Risk Indicators",
+        "count": 1,
+        "items": [
+          "Cardiovascular Risk Indicators"
+        ],
+        "action_required": "Consult healthcare provider soon"
+      },
+      {
+        "priority": 3,
+        "category": "Abnormal Parameters",
+        "count": 2,
+        "items": [
+          "CHOLESTEROL",
+          "LDL"
+        ],
+        "action_required": "Medical consultation recommended"
+      },
+      {
+        "priority": 4,
+        "category": "Borderline Values",
+        "count": 1,
+        "items": [
+          "TRIGLYCERIDES"
+        ],
+        "action_required": "Monitoring and lifestyle modifications recommended"
+      }
+    ],
+    "summary_text": "BLOOD TEST ANALYSIS SUMMARY\n============================================================\n\nOVERALL ASSESSMENT:\nAnalyzed 15 parameters. 12 within normal range.\n\nKEY FINDINGS:\n1. Cardiovascular Risk Indicators\n   Pattern identified with 75% confidence\n\nIDENTIFIED PATTERNS:\n  \u2022 Cardiovascular Risk Indicators (Confidence: 75%)\n\nRISK ASSESSMENT:\n  \u2022 Cardiovascular: LOW (Score: 1.7/10)\n  \u2022 Diabetes: LOW (Score: 0.0/10)\n\nRECOMMENDATIONS:\nDetailed recommendations have been generated based on your results.\nPlease review the personalized recommendations section below.\n",
+    "overall_status": {
+      "status": "needs_attention",
+      "color": "yellow",
+      "message": "Some abnormalities detected - medical consultation recommended"
+    }
+  },
+  "recommendations": {
+    "dietary": [
+      "Limit trans fats and cholesterol",
+      "Reduce saturated and trans fats",
+      "Increase soluble fiber intake",
+      "Increase soluble fiber (oats, beans, apples)",
+      "Add omega-3 fatty acids (fish, walnuts, flaxseed)",
+      "Add plant sterols/stanols",
+      "Increase potassium-rich foods",
+      "Reduce sodium intake (<2300mg/day)",
+      "Reduce saturated fat intake (limit red meat, full-fat dairy)",
+      "Use healthy oils (olive oil, avocado oil)",
+      "Heart-healthy diet (low saturated fat, high fiber)"
+    ],
+    "lifestyle": [
+      "Stress management",
+      "Maintain healthy weight",
+      "Quit smoking if applicable",
+      "No smoking",
+      "Regular aerobic exercise (30 minutes daily)",
+      "Regular exercise",
+      "Maintain healthy BMI",
+      "Limit alcohol consumption",
+      "Weight management",
+      "Regular cardiovascular exercise"
+    ],
+    "medical": [
+      "Discuss statin therapy if appropriate",
+      "Regular lipid panel monitoring",
+      "Regular monitoring",
+      "Consult cardiologist or lipid specialist",
+      "Consider cardiac risk assessment",
+      "Consult about statin therapy",
+      "Blood pressure monitoring",
+      "Discuss preventive strategies",
+      "Cardiology consultation"
+    ],
+    "monitoring": [
+      {
+        "test": "Repeat blood work",
+        "frequency": "3-6 months",
+        "reason": "Monitor abnormal values"
+      },
+      {
+        "test": "Lipid panel and blood pressure",
+        "frequency": "Every 3-6 months",
+        "reason": "Cardiovascular risk management"
+      },
+      {
+        "test": "Repeat parameters: TRIGLYCERIDES",
+        "frequency": "6-12 months",
+        "reason": "Track borderline values"
+      }
+    ],
+    "immediate_actions": []
+  },
+  "summary_text": "BLOOD TEST ANALYSIS SUMMARY\n============================================================\n\nOVERALL ASSESSMENT:\nAnalyzed 15 parameters. 12 within normal range.\n\nKEY FINDINGS:\n1. Cardiovascular Risk Indicators\n   Pattern identified with 75% confidence\n\nIDENTIFIED PATTERNS:\n  \u2022 Cardiovascular Risk Indicators (Confidence: 75%)\n\nRISK ASSESSMENT:\n  \u2022 Cardiovascular: LOW (Score: 1.7/10)\n  \u2022 Diabetes: LOW (Score: 0.0/10)\n\nRECOMMENDATIONS:\nDetailed recommendations have been generated based on your results.\nPlease review the personalized recommendations section below.\n",
+  "formatted_recommendations": "PERSONALIZED HEALTH RECOMMENDATIONS\n============================================================\n\nMEDICAL CONSULTATION:\n  1. Discuss statin therapy if appropriate\n  2. Regular lipid panel monitoring\n  3. Regular monitoring\n  4. Consult cardiologist or lipid specialist\n  5. Consider cardiac risk assessment\n  6. Consult about statin therapy\n  7. Blood pressure monitoring\n  8. Discuss preventive strategies\n  9. Cardiology consultation\n\nDIETARY RECOMMENDATIONS:\n  1. Limit trans fats and cholesterol\n  2. Reduce saturated and trans fats\n  3. Increase soluble fiber intake\n  4. Increase soluble fiber (oats, beans, apples)\n  5. Add omega-3 fatty acids (fish, walnuts, flaxseed)\n  6. Add plant sterols/stanols\n  7. Increase potassium-rich foods\n  8. Reduce sodium intake (<2300mg/day)\n  9. Reduce saturated fat intake (limit red meat, full-fat dairy)\n  10. Use healthy oils (olive oil, avocado oil)\n  11. Heart-healthy diet (low saturated fat, high fiber)\n\nLIFESTYLE MODIFICATIONS:\n  1. Stress management\n  2. Maintain healthy weight\n  3. Quit smoking if applicable\n  4. No smoking\n  5. Regular aerobic exercise (30 minutes daily)\n  6. Regular exercise\n  7. Maintain healthy BMI\n  8. Limit alcohol consumption\n  9. Weight management\n  10. Regular cardiovascular exercise\n\nMONITORING PLAN:\n  \u2022 Repeat blood work\n    Frequency: 3-6 months\n    Reason: Monitor abnormal values\n\n  \u2022 Lipid panel and blood pressure\n    Frequency: Every 3-6 months\n    Reason: Cardiovascular risk management\n\n  \u2022 Repeat parameters: TRIGLYCERIDES\n    Frequency: 6-12 months\n    Reason: Track borderline values\n\n============================================================\nDISCLAIMER: These recommendations are AI-generated and should\nnot replace professional medical advice. Always consult with\nqualified healthcare providers for medical decisions.\n",
+  "overall_status": "needs_attention",
+  "disclaimer": "AI-generated report for educational purposes only. Not a substitute for professional medical advice."
+}

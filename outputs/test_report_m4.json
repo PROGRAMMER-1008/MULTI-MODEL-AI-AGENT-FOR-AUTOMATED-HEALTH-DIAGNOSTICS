@@ -1,0 +1,479 @@
+{
+  "metadata": {
+    "report_id": "RPT00001",
+    "patient_id": "PAT46048",
+    "test_date": "2026-01-17",
+    "lab_name": "MediTest Center",
+    "gender": "male",
+    "age": 39,
+    "processing_time": 0.007
+  },
+  "parameter_summary": {
+    "total_parameters": 15,
+    "normal": 15,
+    "abnormal": 0,
+    "critical": 0,
+    "borderline": 0,
+    "parameters_by_status": {
+      "normal": [
+        "HEMOGLOBIN",
+        "WBC",
+        "RBC",
+        "PLATELETS",
+        "GLUCOSE",
+        "CHOLESTEROL",
+        "HDL",
+        "LDL",
+        "TRIGLYCERIDES",
+        "CREATININE",
+        "BUN",
+        "ALT",
+        "AST",
+        "TSH",
+        "HBA1C"
+      ]
+    }
+  },
+  "interpretations": [
+    {
+      "original_name": "Hemoglobin",
+      "standard_name": "HEMOGLOBIN",
+      "value": 14.6,
+      "unit": "g/dL",
+      "reference_min": 13.5,
+      "reference_max": 17.5,
+      "extraction_confidence": 1.0,
+      "is_valid": true,
+      "validation_notes": [],
+      "status": "normal",
+      "deviation_percentage": 0.0,
+      "interpretation_message": "Hemoglobin is within normal range.",
+      "requires_attention": false,
+      "is_critical": false
+    },
+    {
+      "original_name": "WBC",
+      "standard_name": "WBC",
+      "value": 5.83,
+      "unit": "10^3/\u03bcL",
+      "reference_min": 4.0,
+      "reference_max": 11.0,
+      "extraction_confidence": 1.0,
+      "is_valid": true,
+      "validation_notes": [],
+      "status": "normal",
+      "deviation_percentage": 0.0,
+      "interpretation_message": "Wbc is within normal range.",
+      "requires_attention": false,
+      "is_critical": false
+    },
+    {
+      "original_name": "RBC",
+      "standard_name": "RBC",
+      "value": 5.6,
+      "unit": "10^6/\u03bcL",
+      "reference_min": 4.7,
+      "reference_max": 6.1,
+      "extraction_confidence": 1.0,
+      "is_valid": true,
+      "validation_notes": [],
+      "status": "normal",
+      "deviation_percentage": 0.0,
+      "interpretation_message": "Rbc is within normal range.",
+      "requires_attention": false,
+      "is_critical": false
+    },
+    {
+      "original_name": "Platelets",
+      "standard_name": "PLATELETS",
+      "value": 281.8,
+      "unit": "10^3/\u03bcL",
+      "reference_min": 150,
+      "reference_max": 400,
+      "extraction_confidence": 1.0,
+      "is_valid": true,
+      "validation_notes": [],
+      "status": "normal",
+      "deviation_percentage": 0.0,
+      "interpretation_message": "Platelets is within normal range.",
+      "requires_attention": false,
+      "is_critical": false
+    },
+    {
+      "original_name": "Glucose",
+      "standard_name": "GLUCOSE",
+      "value": 86.6,
+      "unit": "mg/dL",
+      "reference_min": 70,
+      "reference_max": 100,
+      "extraction_confidence": 1.0,
+      "is_valid": true,
+      "validation_notes": [],
+      "status": "normal",
+      "deviation_percentage": 0.0,
+      "interpretation_message": "Glucose is within normal range.",
+      "requires_attention": false,
+      "is_critical": false
+    },
+    {
+      "original_name": "Total_Cholesterol",
+      "standard_name": "CHOLESTEROL",
+      "value": 43.8,
+      "unit": "mg/dL",
+      "reference_min": 0,
+      "reference_max": 200,
+      "extraction_confidence": 1.0,
+      "is_valid": true,
+      "validation_notes": [],
+      "status": "normal",
+      "deviation_percentage": 0.0,
+      "interpretation_message": "Cholesterol is within normal range.",
+      "requires_attention": false,
+      "is_critical": false
+    },
+    {
+      "original_name": "HDL",
+      "standard_name": "HDL",
+      "value": 285.7,
+      "unit": "mg/dL",
+      "reference_min": 40,
+      "reference_max": 999,
+      "extraction_confidence": 1.0,
+      "is_valid": true,
+      "validation_notes": [],
+      "status": "normal",
+      "deviation_percentage": 0.0,
+      "interpretation_message": "Hdl is within normal range.",
+      "requires_attention": false,
+      "is_critical": false
+    },
+    {
+      "original_name": "LDL",
+      "standard_name": "LDL",
+      "value": 34.0,
+      "unit": "mg/dL",
+      "reference_min": 0,
+      "reference_max": 100,
+      "extraction_confidence": 1.0,
+      "is_valid": true,
+      "validation_notes": [],
+      "status": "normal",
+      "deviation_percentage": 0.0,
+      "interpretation_message": "Ldl is within normal range.",
+      "requires_attention": false,
+      "is_critical": false
+    },
+    {
+      "original_name": "Triglycerides",
+      "standard_name": "TRIGLYCERIDES",
+      "value": 84.2,
+      "unit": "mg/dL",
+      "reference_min": 0,
+      "reference_max": 150,
+      "extraction_confidence": 1.0,
+      "is_valid": true,
+      "validation_notes": [],
+      "status": "normal",
+      "deviation_percentage": 0.0,
+      "interpretation_message": "Triglycerides is within normal range.",
+      "requires_attention": false,
+      "is_critical": false
+    },
+    {
+      "original_name": "Creatinine",
+      "standard_name": "CREATININE",
+      "value": 1.0,
+      "unit": "mg/dL",
+      "reference_min": 0.7,
+      "reference_max": 1.3,
+      "extraction_confidence": 1.0,
+      "is_valid": true,
+      "validation_notes": [],
+      "status": "normal",
+      "deviation_percentage": 0.0,
+      "interpretation_message": "Creatinine is within normal range.",
+      "requires_attention": false,
+      "is_critical": false
+    },
+    {
+      "original_name": "BUN",
+      "standard_name": "BUN",
+      "value": 15.2,
+      "unit": "mg/dL",
+      "reference_min": 7,
+      "reference_max": 20,
+      "extraction_confidence": 1.0,
+      "is_valid": true,
+      "validation_notes": [],
+      "status": "normal",
+      "deviation_percentage": 0.0,
+      "interpretation_message": "Bun is within normal range.",
+      "requires_attention": false,
+      "is_critical": false
+    },
+    {
+      "original_name": "ALT",
+      "standard_name": "ALT",
+      "value": 37.0,
+      "unit": "U/L",
+      "reference_min": 7,
+      "reference_max": 56,
+      "extraction_confidence": 1.0,
+      "is_valid": true,
+      "validation_notes": [],
+      "status": "normal",
+      "deviation_percentage": 0.0,
+      "interpretation_message": "Alt is within normal range.",
+      "requires_attention": false,
+      "is_critical": false
+    },
+    {
+      "original_name": "AST",
+      "standard_name": "AST",
+      "value": 24.0,
+      "unit": "U/L",
+      "reference_min": 10,
+      "reference_max": 40,
+      "extraction_confidence": 1.0,
+      "is_valid": true,
+      "validation_notes": [],
+      "status": "normal",
+      "deviation_percentage": 0.0,
+      "interpretation_message": "Ast is within normal range.",
+      "requires_attention": false,
+      "is_critical": false
+    },
+    {
+      "original_name": "TSH",
+      "standard_name": "TSH",
+      "value": 2.1,
+      "unit": "mIU/L",
+      "reference_min": 0.4,
+      "reference_max": 4.0,
+      "extraction_confidence": 1.0,
+      "is_valid": true,
+      "validation_notes": [],
+      "status": "normal",
+      "deviation_percentage": 0.0,
+      "interpretation_message": "Tsh is within normal range.",
+      "requires_attention": false,
+      "is_critical": false
+    },
+    {
+      "original_name": "HbA1c",
+      "standard_name": "HBA1C",
+      "value": 4.6,
+      "unit": "%",
+      "reference_min": 4.0,
+      "reference_max": 5.6,
+      "extraction_confidence": 1.0,
+      "is_valid": true,
+      "validation_notes": [],
+      "status": "normal",
+      "deviation_percentage": 0.0,
+      "interpretation_message": "Hba1C is within normal range.",
+      "requires_attention": false,
+      "is_critical": false
+    }
+  ],
+  "pattern_analysis": {
+    "patterns": [],
+    "risk_scores": {
+      "cardiovascular": {
+        "score": 0,
+        "level": "low",
+        "factors_evaluated": [
+          "cholesterol",
+          "LDL",
+          "HDL",
+          "triglycerides"
+        ],
+        "description": "Cardiovascular risk is low based on lipid panel"
+      },
+      "diabetes": {
+        "score": 0.0,
+        "level": "low",
+        "factors_evaluated": [
+          "glucose",
+          "HbA1c"
+        ],
+        "description": "Diabetes risk is low based on glucose markers"
+      }
+    },
+    "ratios": {
+      "cholesterol_hdl_ratio": {
+        "value": 0.15,
+        "interpretation": "optimal",
+        "description": "Total Cholesterol to HDL ratio"
+      },
+      "ldl_hdl_ratio": {
+        "value": 0.12,
+        "interpretation": "optimal",
+        "description": "LDL to HDL ratio"
+      },
+      "bun_creatinine_ratio": {
+        "value": 15.2,
+        "interpretation": "normal",
+        "description": "BUN to Creatinine ratio"
+      }
+    },
+    "overall_risk_level": {
+      "level": "low",
+      "description": "Low overall risk based on available data",
+      "patterns_found": 0,
+      "high_risk_scores": 0
+    }
+  },
+  "synthesized_findings": {
+    "categorized_parameters": {
+      "critical": [],
+      "abnormal": [],
+      "borderline": [],
+      "normal": [
+        {
+          "name": "HEMOGLOBIN",
+          "value": 14.6,
+          "unit": "g/dL",
+          "reference_range": "13.5 - 17.5",
+          "status": "normal",
+          "message": "Hemoglobin is within normal range."
+        },
+        {
+          "name": "WBC",
+          "value": 5.83,
+          "unit": "10^3/\u03bcL",
+          "reference_range": "4.0 - 11.0",
+          "status": "normal",
+          "message": "Wbc is within normal range."
+        },
+        {
+          "name": "RBC",
+          "value": 5.6,
+          "unit": "10^6/\u03bcL",
+          "reference_range": "4.7 - 6.1",
+          "status": "normal",
+          "message": "Rbc is within normal range."
+        },
+        {
+          "name": "PLATELETS",
+          "value": 281.8,
+          "unit": "10^3/\u03bcL",
+          "reference_range": "150 - 400",
+          "status": "normal",
+          "message": "Platelets is within normal range."
+        },
+        {
+          "name": "GLUCOSE",
+          "value": 86.6,
+          "unit": "mg/dL",
+          "reference_range": "70 - 100",
+          "status": "normal",
+          "message": "Glucose is within normal range."
+        },
+        {
+          "name": "CHOLESTEROL",
+          "value": 43.8,
+          "unit": "mg/dL",
+          "reference_range": "0 - 200",
+          "status": "normal",
+          "message": "Cholesterol is within normal range."
+        },
+        {
+          "name": "HDL",
+          "value": 285.7,
+          "unit": "mg/dL",
+          "reference_range": "40 - 999",
+          "status": "normal",
+          "message": "Hdl is within normal range."
+        },
+        {
+          "name": "LDL",
+          "value": 34.0,
+          "unit": "mg/dL",
+          "reference_range": "0 - 100",
+          "status": "normal",
+          "message": "Ldl is within normal range."
+        },
+        {
+          "name": "TRIGLYCERIDES",
+          "value": 84.2,
+          "unit": "mg/dL",
+          "reference_range": "0 - 150",
+          "status": "normal",
+          "message": "Triglycerides is within normal range."
+        },
+        {
+          "name": "CREATININE",
+          "value": 1.0,
+          "unit": "mg/dL",
+          "reference_range": "0.7 - 1.3",
+          "status": "normal",
+          "message": "Creatinine is within normal range."
+        },
+        {
+          "name": "BUN",
+          "value": 15.2,
+          "unit": "mg/dL",
+          "reference_range": "7 - 20",
+          "status": "normal",
+          "message": "Bun is within normal range."
+        },
+        {
+          "name": "ALT",
+          "value": 37.0,
+          "unit": "U/L",
+          "reference_range": "7 - 56",
+          "status": "normal",
+          "message": "Alt is within normal range."
+        },
+        {
+          "name": "AST",
+          "value": 24.0,
+          "unit": "U/L",
+          "reference_range": "10 - 40",
+          "status": "normal",
+          "message": "Ast is within normal range."
+        },
+        {
+          "name": "TSH",
+          "value": 2.1,
+          "unit": "mIU/L",
+          "reference_range": "0.4 - 4.0",
+          "status": "normal",
+          "message": "Tsh is within normal range."
+        },
+        {
+          "name": "HBA1C",
+          "value": 4.6,
+          "unit": "%",
+          "reference_range": "4.0 - 5.6",
+          "status": "normal",
+          "message": "Hba1C is within normal range."
+        }
+      ]
+    },
+    "key_findings": [],
+    "priority_issues": [],
+    "summary_text": "BLOOD TEST ANALYSIS SUMMARY\n============================================================\n\nOVERALL ASSESSMENT:\nAnalyzed 15 parameters. 15 within normal range.\n\nRISK ASSESSMENT:\n  \u2022 Cardiovascular: LOW (Score: 0/10)\n  \u2022 Diabetes: LOW (Score: 0.0/10)\n\nRECOMMENDATIONS:\nDetailed recommendations have been generated based on your results.\nPlease review the personalized recommendations section below.\n",
+    "overall_status": {
+      "status": "healthy",
+      "color": "green",
+      "message": "All parameters within acceptable ranges"
+    }
+  },
+  "recommendations": {
+    "dietary": [
+      "Maintain balanced, nutritious diet"
+    ],
+    "lifestyle": [
+      "Continue maintaining healthy lifestyle habits"
+    ],
+    "medical": [],
+    "monitoring": [],
+    "immediate_actions": []
+  },
+  "summary_text": "BLOOD TEST ANALYSIS SUMMARY\n============================================================\n\nOVERALL ASSESSMENT:\nAnalyzed 15 parameters. 15 within normal range.\n\nRISK ASSESSMENT:\n  \u2022 Cardiovascular: LOW (Score: 0/10)\n  \u2022 Diabetes: LOW (Score: 0.0/10)\n\nRECOMMENDATIONS:\nDetailed recommendations have been generated based on your results.\nPlease review the personalized recommendations section below.\n",
+  "formatted_recommendations": "PERSONALIZED HEALTH RECOMMENDATIONS\n============================================================\n\nDIETARY RECOMMENDATIONS:\n  1. Maintain balanced, nutritious diet\n\nLIFESTYLE MODIFICATIONS:\n  1. Continue maintaining healthy lifestyle habits\n\n============================================================\nDISCLAIMER: These recommendations are AI-generated and should\nnot replace professional medical advice. Always consult with\nqualified healthcare providers for medical decisions.\n",
+  "overall_status": "healthy",
+  "disclaimer": "AI-generated report for educational purposes only. Not a substitute for professional medical advice."
+}

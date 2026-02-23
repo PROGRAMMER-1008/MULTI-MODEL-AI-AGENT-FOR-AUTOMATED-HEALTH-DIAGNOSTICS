@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Health Report – RPT00020</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', sans-serif; background: #f0f2f5;
+         color: #2c3e50; padding: 20px; }
+  .container { max-width: 960px; margin: auto; }
+  .header { background: linear-gradient(135deg,#2c3e50,#3498db);
+             color: white; padding: 30px; border-radius: 12px;
+             margin-bottom: 20px; }
+  .header h1 { font-size: 1.8rem; }
+  .header p  { opacity: .85; margin-top: 4px; }
+  .status-badge { display:inline-block; padding:8px 18px;
+                   border-radius:20px; font-weight:700;
+                   background:#f39c12; color:white;
+                   margin-top:12px; font-size:.95rem; }
+  .card { background:white; border-radius:12px;
+           padding:24px; margin-bottom:20px;
+           box-shadow:0 2px 8px rgba(0,0,0,.07); }
+  .card h2 { font-size:1.15rem; color:#2c3e50;
+              margin-bottom:16px; padding-bottom:8px;
+              border-bottom:2px solid #3498db; }
+  .info-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+  .info-item { background:#f8f9fa; padding:12px; border-radius:8px; }
+  .info-item .label { font-size:.75rem; color:#7f8c8d;
+                        text-transform:uppercase; }
+  .info-item .value { font-weight:600; margin-top:2px; }
+  table { width:100%; border-collapse:collapse; font-size:.9rem; }
+  th { background:#2c3e50; color:white; padding:10px 14px;
+        text-align:left; }
+  td { padding:10px 14px; border-bottom:1px solid #ecf0f1; }
+  tr:hover td { background:#f8f9fa; }
+  .tag { display:inline-block; padding:3px 10px; border-radius:12px;
+          font-size:.78rem; font-weight:600; color:white; }
+  .tag-normal         { background:#27ae60; }
+  .tag-high           { background:#e74c3c; }
+  .tag-low            { background:#e67e22; }
+  .tag-borderline_high{ background:#f39c12; }
+  .tag-borderline_low { background:#f39c12; }
+  .tag-critical_high  { background:#8e44ad; }
+  .tag-critical_low   { background:#8e44ad; }
+  .pattern-card { background:#eaf4fd; border-left:4px solid #3498db;
+                   padding:14px; border-radius:0 8px 8px 0;
+                   margin-bottom:10px; }
+  .risk-bar-wrap { background:#ecf0f1; border-radius:8px;
+                    height:12px; margin:6px 0; overflow:hidden; }
+  .risk-bar { height:100%; border-radius:8px;
+               transition:width .5s; }
+  .rec-category { margin-bottom:18px; }
+  .rec-category h3 { font-size:.95rem; color:#2c3e50;
+                       margin-bottom:8px; }
+  .rec-item { background:#f8f9fa; padding:10px 14px;
+               border-radius:6px; margin-bottom:6px;
+               border-left:3px solid #3498db; font-size:.88rem; }
+  .monitor-item { background:#eafaf1; border-left:4px solid #27ae60;
+                   padding:12px; border-radius:0 8px 8px 0;
+                   margin-bottom:10px; }
+  .disclaimer { background:#fdf2e9; border:1px solid #f0a500;
+                 padding:16px; border-radius:8px;
+                 font-size:.82rem; color:#7f6000; }
+  @media(max-width:600px){
+    .info-grid{ grid-template-columns:1fr 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- Header -->
+  <div class="header">
+    <h1>🩺 Blood Report Analysis</h1>
+    <p>AI-Powered Health Diagnostics System</p>
+    <div class="status-badge">⚠️ Needs Attention</div>
+  </div>
+
+  <!-- Patient Info -->
+  <div class="card">
+    <h2>👤 Patient Information</h2>
+    <div class="info-grid">
+      <div class="info-item">
+        <div class="label">Report ID</div>
+        <div class="value">RPT00020</div>
+      </div>
+      <div class="info-item">
+        <div class="label">Patient ID</div>
+        <div class="value">PAT66531</div>
+      </div>
+      <div class="info-item">
+        <div class="label">Test Date</div>
+        <div class="value">2025-12-05</div>
+      </div>
+      <div class="info-item">
+        <div class="label">Laboratory</div>
+        <div class="value">HealthLab Plus</div>
+      </div>
+      <div class="info-item">
+        <div class="label">Gender</div>
+        <div class="value">Male</div>
+      </div>
+      <div class="info-item">
+        <div class="label">Age</div>
+        <div class="value">67</div>
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="card">
+    <h2>🔬 Parameter Analysis</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Parameter</th><th>Value</th><th>Unit</th>
+          <th>Reference Range</th><th>Deviation</th><th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+            <tr>
+              <td>✅ HEMOGLOBIN</td>
+              <td><strong>16.5</strong></td>
+              <td>g/dL</td>
+              <td>13.5 – 17.5</td>
+              <td>—</td>
+              <td><span class="tag tag-normal">Normal</span></td>
+            </tr>
+            <tr>
+              <td>✅ WBC</td>
+              <td><strong>8.02</strong></td>
+              <td>10^3/μL</td>
+              <td>4.0 – 11.0</td>
+              <td>—</td>
+              <td><span class="tag tag-normal">Normal</span></td>
+            </tr>
+            <tr>
+              <td>✅ RBC</td>
+              <td><strong>5.54</strong></td>
+              <td>10^6/μL</td>
+              <td>4.7 – 6.1</td>
+              <td>—</td>
+              <td><span class="tag tag-normal">Normal</span></td>
+            </tr>
+            <tr>
+              <td>✅ PLATELETS</td>
+              <td><strong>218.69</strong></td>
+              <td>10^3/μL</td>
+              <td>150 – 400</td>
+              <td>—</td>
+              <td><span class="tag tag-normal">Normal</span></td>
+            </tr>
+            <tr>
+              <td>✅ GLUCOSE</td>
+              <td><strong>92.2</strong></td>
+              <td>mg/dL</td>
+              <td>70 – 100</td>
+              <td>—</td>
+              <td><span class="tag tag-normal">Normal</span></td>
+            </tr>
+            <tr>
+              <td>✅ CHOLESTEROL</td>
+              <td><strong>100.9</strong></td>
+              <td>mg/dL</td>
+              <td>0 – 200</td>
+              <td>—</td>
+              <td><span class="tag tag-normal">Normal</span></td>
+            </tr>
+            <tr>
+              <td>✅ HDL</td>
+              <td><strong>615.5</strong></td>
+              <td>mg/dL</td>
+              <td>40 – 999</td>
+              <td>—</td>
+              <td><span class="tag tag-normal">Normal</span></td>
+            </tr>
+            <tr>
+              <td>✅ LDL</td>
+              <td><strong>39.6</strong></td>
+              <td>mg/dL</td>
+              <td>0 – 100</td>
+              <td>—</td>
+              <td><span class="tag tag-normal">Normal</span></td>
+            </tr>
+            <tr>
+              <td>✅ TRIGLYCERIDES</td>
+              <td><strong>92.7</strong></td>
+              <td>mg/dL</td>
+              <td>0 – 150</td>
+              <td>—</td>
+              <td><span class="tag tag-normal">Normal</span></td>
+            </tr>
+            <tr>
+              <td>✅ CREATININE</td>
+              <td><strong>1.0</strong></td>
+              <td>mg/dL</td>
+              <td>0.7 – 1.3</td>
+              <td>—</td>
+              <td><span class="tag tag-normal">Normal</span></td>
+            </tr>
+            <tr>
+              <td>✅ BUN</td>
+              <td><strong>11.1</strong></td>
+              <td>mg/dL</td>
+              <td>7 – 20</td>
+              <td>—</td>
+              <td><span class="tag tag-normal">Normal</span></td>
+            </tr>
+            <tr>
+              <td>⬆️ ALT</td>
+              <td><strong>68.0</strong></td>
+              <td>U/L</td>
+              <td>7 – 56</td>
+              <td>+21.4%</td>
+              <td><span class="tag tag-high">High</span></td>
+            </tr>
+            <tr>
+              <td>⬆️ AST</td>
+              <td><strong>46.0</strong></td>
+              <td>U/L</td>
+              <td>10 – 40</td>
+              <td>+15.0%</td>
+              <td><span class="tag tag-high">High</span></td>
+            </tr>
+            <tr>
+              <td>✅ TSH</td>
+              <td><strong>2.7</strong></td>
+              <td>mIU/L</td>
+              <td>0.4 – 4.0</td>
+              <td>—</td>
+              <td><span class="tag tag-normal">Normal</span></td>
+            </tr>
+            <tr>
+              <td>✅ HBA1C</td>
+              <td><strong>4.5</strong></td>
+              <td>%</td>
+              <td>4.0 – 5.6</td>
+              <td>—</td>
+              <td><span class="tag tag-normal">Normal</span></td>
+            </tr></tbody>
+    </table>
+  </div>
+  <div class="card"><h2>🔍 Clinical Patterns</h2>
+    <div class="pattern-card">
+      <strong>🔷 Liver Function Concern</strong>
+      <div style="font-size:.82rem;color:#555;margin:4px 0">
+        Confidence: 100%
+      </div>
+      <ul style="margin-left:18px;font-size:.85rem"><li>ALT: 68.0 (threshold 56)</li><li>AST: 46.0 (threshold 40)</li></ul>
+    </div></div>
+  <div class="card"><h2>📊 Risk Assessment</h2>
+    <div style="margin-bottom:16px">
+      <div style="display:flex;justify-content:space-between">
+        <strong>Cardiovascular Risk</strong>
+        <span style="color:#27ae60;font-weight:700">
+          LOW (0/10)
+        </span>
+      </div>
+      <div class="risk-bar-wrap">
+        <div class="risk-bar"
+             style="width:0%;background:#27ae60"></div>
+      </div>
+      <div style="font-size:.82rem;color:#555">Cardiovascular risk is low based on lipid panel</div>
+    </div>
+    <div style="margin-bottom:16px">
+      <div style="display:flex;justify-content:space-between">
+        <strong>Diabetes Risk</strong>
+        <span style="color:#27ae60;font-weight:700">
+          LOW (0.0/10)
+        </span>
+      </div>
+      <div class="risk-bar-wrap">
+        <div class="risk-bar"
+             style="width:0.0%;background:#27ae60"></div>
+      </div>
+      <div style="font-size:.82rem;color:#555">Diabetes risk is low based on glucose markers</div>
+    </div>
+    <div style="background:#f8f9fa;padding:10px;border-radius:8px;
+                margin-bottom:10px;font-size:.88rem">
+      <strong>Total Cholesterol to HDL ratio</strong>:
+      0.16
+      <span style="color:#7f8c8d"> — optimal</span>
+    </div>
+    <div style="background:#f8f9fa;padding:10px;border-radius:8px;
+                margin-bottom:10px;font-size:.88rem">
+      <strong>LDL to HDL ratio</strong>:
+      0.06
+      <span style="color:#7f8c8d"> — optimal</span>
+    </div>
+    <div style="background:#f8f9fa;padding:10px;border-radius:8px;
+                margin-bottom:10px;font-size:.88rem">
+      <strong>BUN to Creatinine ratio</strong>:
+      11.1
+      <span style="color:#7f8c8d"> — normal</span>
+    </div></div>
+  <div class="card"><h2>💊 Personalized Recommendations</h2>
+    <div class="rec-category">
+      <h3 style="color:#8e44ad">🏥 Medical Consultation</h3>
+      <div class="rec-item">Liver function evaluation</div><div class="rec-item">Consult hepatologist</div><div class="rec-item">Rule out hepatitis</div><div class="rec-item">Liver function assessment</div><div class="rec-item">Rule out liver disease</div>
+    </div>
+    <div class="rec-category">
+      <h3 style="color:#27ae60">🥗 Dietary Recommendations</h3>
+      <div class="rec-item">Reduce fatty foods</div><div class="rec-item">Limit alcohol consumption</div><div class="rec-item">Limit alcohol</div><div class="rec-item">Healthy balanced diet</div><div class="rec-item">Maintain healthy weight</div>
+    </div>
+    <div class="rec-category">
+      <h3 style="color:#2980b9">🏃 Lifestyle Modifications</h3>
+      <div class="rec-item">Regular exercise</div><div class="rec-item">Avoid hepatotoxic substances</div>
+    </div></div>
+  <div class="card"><h2>📅 Monitoring Plan</h2>
+    <div class="monitor-item">
+      <strong>Repeat blood work</strong>
+      <div style="font-size:.82rem;color:#555;margin-top:4px">
+        📅 Frequency: 3-6 months &nbsp;|&nbsp;
+        Reason: Monitor abnormal values
+      </div>
+    </div></div>
+
+  <!-- Disclaimer -->
+  <div class="disclaimer">
+    ⚠️ <strong>Medical Disclaimer:</strong>
+    This report is generated by an AI system for educational purposes only.
+    It does not constitute medical advice, diagnosis, or treatment.
+    Always consult a qualified healthcare professional for medical decisions.
+  </div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,115 @@
+{
+  "report_id": "RPT00006",
+  "patient_id": "PAT60019",
+  "test_date": "2025-12-02",
+  "lab_name": "CityLab",
+  "gender": "male",
+  "age": 58,
+  "parameters": [
+    {
+      "name": "Hemoglobin",
+      "value": 14.9,
+      "unit": "g/dL",
+      "reference_min": 13.5,
+      "reference_max": 17.5
+    },
+    {
+      "name": "WBC",
+      "value": 7.72,
+      "unit": "10^3/\u03bcL",
+      "reference_min": 4.0,
+      "reference_max": 11.0
+    },
+    {
+      "name": "RBC",
+      "value": 5.77,
+      "unit": "10^6/\u03bcL",
+      "reference_min": 4.7,
+      "reference_max": 6.1
+    },
+    {
+      "name": "Platelets",
+      "value": 302.04,
+      "unit": "10^3/\u03bcL",
+      "reference_min": 150,
+      "reference_max": 400
+    },
+    {
+      "name": "Glucose",
+      "value": 78.1,
+      "unit": "mg/dL",
+      "reference_min": 70,
+      "reference_max": 100
+    },
+    {
+      "name": "Total_Cholesterol",
+      "value": 146.2,
+      "unit": "mg/dL",
+      "reference_min": 0,
+      "reference_max": 200
+    },
+    {
+      "name": "HDL",
+      "value": 663.9,
+      "unit": "mg/dL",
+      "reference_min": 40,
+      "reference_max": 999
+    },
+    {
+      "name": "LDL",
+      "value": 66.1,
+      "unit": "mg/dL",
+      "reference_min": 0,
+      "reference_max": 100
+    },
+    {
+      "name": "Triglycerides",
+      "value": 60.6,
+      "unit": "mg/dL",
+      "reference_min": 0,
+      "reference_max": 150
+    },
+    {
+      "name": "Creatinine",
+      "value": 0.9,
+      "unit": "mg/dL",
+      "reference_min": 0.7,
+      "reference_max": 1.3
+    },
+    {
+      "name": "BUN",
+      "value": 10.8,
+      "unit": "mg/dL",
+      "reference_min": 7,
+      "reference_max": 20
+    },
+    {
+      "name": "ALT",
+      "value": 17.0,
+      "unit": "U/L",
+      "reference_min": 7,
+      "reference_max": 56
+    },
+    {
+      "name": "AST",
+      "value": 29.0,
+      "unit": "U/L",
+      "reference_min": 10,
+      "reference_max": 40
+    },
+    {
+      "name": "TSH",
+      "value": 2.7,
+      "unit": "mIU/L",
+      "reference_min": 0.4,
+      "reference_max": 4.0
+    },
+    {
+      "name": "HbA1c",
+      "value": 5.3,
+      "unit": "%",
+      "reference_min": 4.0,
+      "reference_max": 5.6
+    }
+  ]
+}
